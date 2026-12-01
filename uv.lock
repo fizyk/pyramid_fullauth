@@ -811,7 +811,7 @@ dev = [
     { name = "pyramid", specifier = "==2.1.0" },
     { name = "pyramid-basemodel", specifier = "==1.1.0" },
     { name = "pyramid-localize", specifier = "==2.1.0" },
-    { name = "pyramid-mako", specifier = "==1.1.0" },
+    { name = "pyramid-mako", specifier = "==1.2" },
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-cov", specifier = "==7.1.0" },
     { name = "pytest-mysql", specifier = "==5.0.1" },
@@ -843,15 +843,15 @@ wheels = [
 
 [[package]]
 name = "pyramid-mako"
-version = "1.1.0"
+version = "1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mako" },
     { name = "pyramid" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/63/7b/5e2af68f675071a6bad148c1c393928f0ef5fcd94e95cbf53b89d6471a83/pyramid_mako-1.1.0.tar.gz", hash = "sha256:0066c863441f1c3ddea60cee1ccc50d00a91a317a8052ca44131da1a12a840e2", size = 31236, upload-time = "2019-08-18T23:47:55.719Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d0/33/74541e1f6a2aeebd957bf210a10f0e7913bbe9f59acf9bd548c23624a856/pyramid_mako-1.2.tar.gz", hash = "sha256:e9c8da55a2235d0acd85c49301b1c9ddde225d0bf53afcf880a08d844125ec1e", size = 35321, upload-time = "2026-11-24T00:05:28.826Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/57/ce/bc0aec2166cff2b2a9d061b02b07bfaa2413f31a5f828987038e5e99d53c/pyramid_mako-1.1.0-py2.py3-none-any.whl", hash = "sha256:76104592d292b6974cf7080aa52405c51f396a621535f01e274d7fe546e85a43", size = 14145, upload-time = "2019-08-18T23:47:53.863Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/c2/91bb092ea275a6c3cd680588d345d818c38deab55e4a54b208692e4470cb/pyramid_mako-1.2-py3-none-any.whl", hash = "sha256:4521247c39bd1e1d41cd18ac1726697a3327d16c974778aa3ccb9bf72bd1efa3", size = 8146, upload-time = "2026-11-24T00:05:27.686Z" },
 ]
 
 [[package]]
