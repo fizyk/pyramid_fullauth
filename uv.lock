@@ -815,7 +815,7 @@ dev = [
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-cov", specifier = "==7.1.0" },
     { name = "pytest-mysql", specifier = "==5.0.1" },
-    { name = "pytest-postgresql", specifier = "==10.0.0" },
+    { name = "pytest-postgresql", specifier = "==11.0.0" },
     { name = "pytest-pyramid", specifier = "==2.0.0" },
     { name = "sphinx", marker = "python_full_version >= '3.11'", specifier = "==9.0.4" },
     { name = "sqlalchemy", specifier = "==2.1.9" },
@@ -915,7 +915,7 @@ wheels = [
 
 [[package]]
 name = "pytest-postgresql"
-version = "10.0.0"
+version = "11.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mirakuru" },
@@ -924,9 +924,9 @@ dependencies = [
     { name = "psycopg" },
     { name = "pytest" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e6/9e/8227abd2c91863807b3009ef23e960a677c7beaf93e236bdcb149bf80b43/pytest_postgresql-10.0.0.tar.gz", hash = "sha256:fff4ccd1edd8131ae528fc6236eb11c3502678a2870624fb0ea304e6268dee8d", size = 48441, upload-time = "2026-11-04T15:38:22.988Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/15/54/f38ff69dd999cca446952f89614b588a98ba3aeac1533bfa1c198aa84877/pytest_postgresql-11.0.0.tar.gz", hash = "sha256:e41dc36787b98a0522988e85199df587c7cca8be6dcc554e4e86ad5f4099d5e9", size = 51422, upload-time = "2026-12-04T16:09:34.504Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/55/dd/886b72f6684edc14e06b8d2af0fdc3a0fe74879dbabafecae06892dff085/pytest_postgresql-10.0.0-py3-none-any.whl", hash = "sha256:447c81c7d389ba0f6209cecba37e5ee2ff14127058ed491a3c831f6744d7fe94", size = 42025, upload-time = "2026-11-04T15:38:21.677Z" },
+    { url = "https://files.pythonhosted.org/packages/ad/1b/cb2103ac7fadb6d786f6a2522b64ad68992dddd9157b9074bed92d0272cc/pytest_postgresql-11.0.0-py3-none-any.whl", hash = "sha256:1bc008d64ee6344aa1c6ec8036b00be25c41d83fbb056d11e88b265b6c30ca6e", size = 44306, upload-time = "2026-12-04T16:09:33.205Z" },
 ]
 
 [[package]]
