@@ -27,7 +27,7 @@ jobs:
       with:
         fetch-depth: 0 # otherwise, will fail to push refs to dest repo
         persist-credentials: false
-    - uses: fizyk/actions-reuse/.github/actions/uv@e3d6fc46f2626b76e37dca181bc929e2c2c3d7af # v5.12.4
+    - uses: fizyk/actions-reuse/.github/actions/uv@9874bff583ee7fb618aa621bf1da1a7d5f848058 # v5.12.5
       with:
         python-version: "3.14"
         command: "sphinx-build -b html docs/source build/html"
